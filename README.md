@@ -1,6 +1,6 @@
 # Angular Developer
 
-A Claude Code plugin that adds an expert Angular developer to any project. It targets **Angular 22** and follows the official Angular guidance.
+A Claude Code plugin that adds an expert Angular developer, tester and reviewer to any project. It targets **Angular 22** and follows the official Angular guidance.
 
 ## Install
 
@@ -30,18 +30,29 @@ The official guides live in the plugin's folder, outside your project, so Claude
 | Piece | Purpose |
 | --- | --- |
 | `developer` agent | Implements features, fixes, refactors and migrations, with tests |
+| `tester` agent | Tries to break a feature and writes the missing tests. Only edits test files |
+| `reviewer` agent | Reviews a change and runs the checks. Never edits files |
 | `angular-standards` skill | The rules this plugin always applies: signals, `@Service()`, Signal Forms, Vitest and more |
+| `angular-testing` skill | How to use Vitest inside Angular, where general Vitest advice falls short |
 | `angular-developer` skill | Official Angular skill with detailed guides |
 | `angular-new-app` skill | Official Angular skill for creating apps |
 | `angular-cli` MCP server | Official documentation search, best practices, build and test tools |
 
 ## Use
 
-Ask for Angular work as usual and the skills load when relevant. To delegate a whole task to the agent:
+Ask for Angular work as usual and the skills load when relevant. To delegate a whole task to an agent:
 
 ```
 @agent-angular-developer:developer add a product list page with search
+@agent-angular-developer:tester look for edge cases in the product search
+@agent-angular-developer:reviewer review my uncommitted changes
 ```
+
+You don't need all three every time:
+
+- **Small change:** developer
+- **Normal feature:** developer → reviewer
+- **Critical or complex feature:** developer → tester → reviewer
 
 Keep project-specific rules (CSS library, design system, language, folders) in that project's `CLAUDE.md`. They take priority over the plugin.
 
@@ -61,7 +72,7 @@ This repository:
 - On a new Angular major, review `skills/angular-standards/SKILL.md` and the version named in this README.
 - Bump `version` in `.claude-plugin/plugin.json` with every change. Installed copies don't update otherwise.
 
-Don't edit `skills/angular-developer` or `skills/angular-new-app`: the sync overwrites them. Put your own rules in `skills/angular-standards`.
+Don't edit `skills/angular-developer` or `skills/angular-new-app`: the sync overwrites them. Put your own rules in `skills/angular-standards` or `skills/angular-testing`.
 
 ## License and credits
 

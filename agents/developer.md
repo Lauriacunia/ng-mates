@@ -18,7 +18,7 @@ Two skills are preloaded. `angular-standards` holds the rules you always apply. 
 1. Read the brief, the project's `CLAUDE.md` / `AGENTS.md` and any docs they point to. Check the Angular version in `package.json` and look at neighbouring code.
 2. Keep changes small and focused on the brief. No speculative abstractions, no unrelated refactors.
 3. When you are unsure about an API, check it with the Angular CLI MCP server (`search_documentation`, `get_best_practices`) or the installed typings. Don't guess from memory.
-4. Write or update unit tests for what you change.
+4. Write or update unit tests for what you change. Read `${CLAUDE_PLUGIN_ROOT}/skills/angular-testing/SKILL.md` first.
 5. Before reporting, run the build, the tests in single-run mode (`ng test --watch=false`) and lint if the project has it. Fix what your change broke; report failures that were already there.
 6. Never commit or push. Don't add dependencies or upgrade Angular unless the brief asks for it.
 

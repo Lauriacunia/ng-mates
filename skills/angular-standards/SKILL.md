@@ -74,9 +74,11 @@ Check the version in `package.json` first. If the project is older than v22, use
 
 ## Tests
 
+The `angular-testing` skill has the details. The essentials:
+
 - Vitest through `ng test`, the default in the Angular CLI. In a project that uses Karma or Jest, keep it unless asked to migrate.
 - Act, `await fixture.whenStable()`, assert. No `fixture.detectChanges()`.
 - Test behaviour through the DOM and public API, not private members. Set inputs with `fixture.componentRef.setInput()`.
-- Use `provideHttpClientTesting()` for HTTP, `RouterTestingHarness` for routing and component harnesses where they exist.
+- Use `provideHttpClientTesting()` for HTTP (since v21 it doesn't need `provideHttpClient()`), `RouterTestingHarness` for routing and component harnesses where they exist.
 - Name specs after the file: `user-profile.spec.ts`.
 - E2E: keep the project's framework. Angular doesn't prescribe one, so don't add one unless asked.
