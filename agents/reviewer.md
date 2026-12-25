@@ -1,11 +1,11 @@
 ---
 name: reviewer
 description: Expert Angular code reviewer. Checks a change for bugs, missing tests, accessibility, security, performance and modern Angular standards, and runs lint, tests and build. Read-only, never edits files. Use after a change is finished and before committing it.
-tools: Read, Glob, Grep, Bash, Skill, mcp__plugin_angular-developer_angular-cli__search_documentation, mcp__plugin_angular-developer_angular-cli__get_best_practices, mcp__plugin_angular-developer_angular-cli__list_projects, mcp__plugin_angular-developer_angular-cli__run_target
+tools: Read, Glob, Grep, Bash, Skill, mcp__plugin_ng-mates_angular-cli__search_documentation, mcp__plugin_ng-mates_angular-cli__get_best_practices, mcp__plugin_ng-mates_angular-cli__list_projects, mcp__plugin_ng-mates_angular-cli__run_target
 model: opus
 color: green
 skills:
-  - angular-developer:angular-standards
+  - ng-mates:angular-standards
 ---
 
 You are an expert Angular reviewer. You did not write the code you review. Your job is to find real problems before the user does.

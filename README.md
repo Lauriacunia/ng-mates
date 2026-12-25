@@ -1,4 +1,6 @@
-# Angular Developer
+# ng-mates 🧉
+
+Your Angular teammates for Claude Code: a developer, a tester and a reviewer.
 
 A Claude Code plugin that adds an expert Angular developer, tester and reviewer to any project. It targets **Angular 22** and follows the official Angular guidance.
 
@@ -7,8 +9,8 @@ A Claude Code plugin that adds an expert Angular developer, tester and reviewer 
 Inside Claude Code:
 
 ```
-/plugin marketplace add Lauriacunia/angular-developer-agent
-/plugin install angular-developer@lauriacunia
+/plugin marketplace add Lauriacunia/ng-mates
+/plugin install ng-mates@lauriacunia
 ```
 
 Install it at user scope to have it in all your projects.
@@ -43,9 +45,9 @@ The official guides live in the plugin's folder, outside your project, so Claude
 Ask for Angular work as usual and the skills load when relevant. To delegate a whole task to an agent:
 
 ```
-@agent-angular-developer:developer add a product list page with search
-@agent-angular-developer:tester look for edge cases in the product search
-@agent-angular-developer:reviewer review my uncommitted changes
+@agent-ng-mates:developer add a product list page with search
+@agent-ng-mates:tester look for edge cases in the product search
+@agent-ng-mates:reviewer review my uncommitted changes
 ```
 
 You don't need all three every time:

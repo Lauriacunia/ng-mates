@@ -4,7 +4,7 @@
   "owner": { "name": "Lauriacunia" },
   "plugins": [
     {
-      "name": "angular-developer",
+      "name": "ng-mates",
       "source": "./",
       "description": "Expert Angular team: developer, tester and reviewer agents, official Angular skills, modern standards and Angular CLI MCP server."
     }
