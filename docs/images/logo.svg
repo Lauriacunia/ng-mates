@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="ng-mates logo: a smiling mate gourd">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4d8d"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+    <linearGradient id="gourd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c47a45"/><stop offset="1" stop-color="#7c3f1d"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b9c0d4"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M104 218 58 270l46 52"/><path d="m408 218 46 52-46 52"/>
+  </g>
+  <path d="M170 186C112 236 112 330 150 384c26 38 64 54 106 54s80-16 106-54c38-54 38-148-20-198Z" fill="url(#gourd)"/>
+  <path d="M148 262c-12 44-4 88 18 116" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="14" stroke-linecap="round"/>
+  <path d="M176 180c4-36 38-52 80-52s76 16 80 52Z" fill="#65a30d"/>
+  <path d="M286 190 340 78h50" fill="none" stroke="url(#metal)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="152" y="166" width="208" height="38" rx="19" fill="url(#metal)"/>
+  <g fill="#2a1208"><circle cx="212" cy="288" r="17"/><circle cx="300" cy="288" r="17"/></g>
+  <g fill="#fff"><circle cx="218" cy="282" r="6"/><circle cx="306" cy="282" r="6"/></g>
+  <g fill="#ff4d8d" fill-opacity=".55"><circle cx="180" cy="326" r="17"/><circle cx="332" cy="326" r="17"/></g>
+  <path d="M222 326c14 30 54 30 68 0Z" fill="#2a1208" stroke="#2a1208" stroke-width="8" stroke-linejoin="round"/>
+</svg>
