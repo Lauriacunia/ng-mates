@@ -1,0 +1,12 @@
+{
+  "name": "lauriacunia",
+  "description": "Reusable Claude Code plugins for Angular projects.",
+  "owner": { "name": "Lauriacunia" },
+  "plugins": [
+    {
+      "name": "angular-developer",
+      "source": "./",
+      "description": "Expert Angular developer: agent, official Angular skills, modern standards and Angular CLI MCP server."
+    }
+  ]
+}

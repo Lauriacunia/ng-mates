@@ -1,0 +1,9 @@
+{
+  "name": "angular-developer",
+  "version": "0.1.0",
+  "description": "Expert Angular developer: an agent, the official Angular skills, modern Angular standards and the Angular CLI MCP server.",
+  "author": { "name": "Lauriacunia" },
+  "repository": "https://github.com/Lauriacunia/angular-developer-agent",
+  "license": "MIT",
+  "keywords": ["angular", "signals", "vitest", "typescript"]
+}
